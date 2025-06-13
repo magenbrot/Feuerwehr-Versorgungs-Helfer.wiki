@@ -11,6 +11,8 @@ Funktionen:
   * ein systemweites Limit hinterlegen, ab dem ein Benutzer nichts mehr buchen kann
   * eine Einstellung wie viel Guthaben beim Scannen abgezogen wird
   * API-Benutzer und API-Keys verwalten
+  * Self-Register von Benutzern
+  * "Passwort vergessen"-Funktion (nur für Benutzer, die eine Emailadresse hinterlegt haben)
 * Emailbenachrichtigungen bei
   * Ausführung einer Transaktion (Strich gemacht) und an welchem Client
   * wenn das Guthaben 0 erreicht
