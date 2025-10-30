@@ -1,1 +1,1 @@
-2025 Feuerwehr-Versorgungs-Helfer | Version "2025.10.03" | [Unterstütze den Entwickler](https://github.com/sponsors/magenbrot)
+2025 Feuerwehr-Versorgungs-Helfer (Oliver Völker) | Version "2025.10.03" | [Unterstütze den Entwickler](https://github.com/sponsors/magenbrot)
