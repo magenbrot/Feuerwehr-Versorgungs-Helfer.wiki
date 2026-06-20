@@ -1,6 +1,6 @@
-# Benutzerhandbuch: Feuerwehr-Versorgungs-Helfer (CHRIS) 🚒🥛🍔
+# Feuerwehr-Versorgungs-Helfer (CHRIS) 🚒🥛🍔
 
-Willkommen beim Benutzerhandbuch für den **Feuerwehr-Versorgungs-Helfer** (auch bekannt als **CHRIS** – *Cleveres Hilfssystem zur Rückverfolgung von Internverpflegung und Strichlisten*). 
+Willkommen beim Benutzerhandbuch für den **Feuerwehr-Versorgungs-Helfer** (auch bekannt als **CHRIS** – *Cleveres Hilfssystem zur Rückverfolgung von Internverpflegung und Strichlisten*).
 
 Dieses System ermöglicht es Mitgliedern der Freiwilligen Feuerwehr Werdau und des Feuerwehrverein Werdau e.V., Getränke und Mahlzeiten digital über Strichlisten zu erfassen und abzurechnen.
 
@@ -25,7 +25,7 @@ Um das System nutzen zu können, benötigst du ein Benutzerkonto.
 2. Klicke auf der Login-Seite auf **Registrieren**.
 3. Trage deinen **Vornamen**, **Nachnamen** und eine gültige **E-Mail-Adresse** ein.
 4. Vergebe ein sicheres Passwort (siehe [Passwort-Richtlinien](#2-sicherheit--passwort-richtlinien)).
-5. Nach Absenden des Formulars wird dein Account erstellt. 
+5. Nach Absenden des Formulars wird dein Account erstellt.
    * *Hinweis:* Ein Administrator muss deinen Account freigeben und dir einen persönlichen **Benutzer-Code** zuweisen bzw. generieren, bevor du Buchungen an den Terminals vornehmen kannst.
 
 ### Anmeldung im Web-Portal
@@ -102,10 +102,10 @@ Der Schutz deiner persönlichen Daten ist uns ein großes Anliegen. Das Abrechnu
   Feuerwehrverein Werdau e.V.
   Sankt-Florian-Straße 1
   08412 Werdau
-  E-Mail: [wda.ffw.verein@gmx.de](mailto:wda.ffw.verein@gmx.de)
+  E-Mail: [vorstand@fwv-werdau.de](mailto:vorstand@fwv-werdau.de)
 * **Technische Infrastruktur & Speicherung**:
   Die Daten werden sicher im Rechenzentrum „noris RZ München Ost“ auf Servern der Firma OVTec gespeichert. Backups werden regelmäßig verschlüsselt erstellt. Passwörter sind über das *scrypt*-Verfahren geschützt und nicht lesbar.
 * **Speicherdauer**:
   Buchungsdaten (inklusive des genutzten Standorts des Scanners) werden aus Gründen der Nachvollziehbarkeit und Kassenprüfung bis zum **31. März des Folgejahres** gespeichert und anschließend automatisch gelöscht.
 * **Deine Rechte**:
-  Du hast jederzeit das Recht auf **Auskunft**, **Berichtigung**, **Einschränkung** oder **Löschung** deiner Daten (sofern keine offenen Forderungen bestehen). Freiwillige Einwilligungen (NFC-Token, E-Mail-Benachrichtigungen) kannst du jederzeit im Web-Portal oder formlos per E-Mail an [wda.ffw.verein@gmx.de](mailto:wda.ffw.verein@gmx.de) widerrufen.
+  Du hast jederzeit das Recht auf **Auskunft**, **Berichtigung**, **Einschränkung** oder **Löschung** deiner Daten (sofern keine offenen Forderungen bestehen). Freiwillige Einwilligungen (NFC-Token, E-Mail-Benachrichtigungen) kannst du jederzeit im Web-Portal oder formlos per E-Mail an [vorstand@fwv-werdau.de](mailto:vorstand@fwv-werdau.de) widerrufen.
